@@ -1,0 +1,75 @@
+.move-card {
+  transition: border 0.1s ease, transform 0.1s ease;
+}
+
+.move-card:enabled:hover {
+  border: 1px solid red;
+}
+.users-move {
+  border: 2px solid red;
+  transform: scale(1.1);
+}
+
+.computers-move {
+  border: 2px solid white;
+  transform: scale(1.1);
+}
+
+.result-text {
+  display: inline-block;
+  animation: pop 0.5s ease-out;
+}
+.result-text.win { color: var(--bs-success-text-emphasis); }
+.result-text.lose { color: var(--bs-danger-text-emphasis); }
+.result-text.draw { color: var(--bs-warning-text-emphasis); }
+
+@keyframes pop {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
+
+.info-hmac {
+  display: inline-flex;
+  margin-right: 10px;
+  justify-content: center;
+  align-items: center;
+  width: 1.6em;
+  height: 1.6em;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  font-size: 0.7em;
+  line-height: 1;
+  vertical-align: middle;
+  cursor: help;
+}
+
+.game {
+  max-width: 54rem;
+}
+
+.play-again {
+  transition: all 0.3s ease;
+}
+
+.play-again i {
+    margin-right: 3px;
+}
+
+.play-again-big {
+  padding: 0.6rem 1.3rem;
+  font-size: 2rem;
+}
+
+.move-handle {
+  cursor: grab;
+}
+
+.move-handle:hover {
+  color: var(--bs-emphasis-color);
+  background-color: var(--bs-secondary-bg);
+}
+
+.move-handle:active {
+  cursor: grabbing;
+}
